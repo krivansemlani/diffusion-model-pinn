@@ -85,7 +85,5 @@ These are minor and common when migrating exploratory notebooks to a production-
 
 This project is released under the MIT License — see `LICENSE`.
 
-## Contact / Contributions
 
-If you want enhancements (fixes, tests, a CLI runner, or GitHub Actions for CI), tell me which you'd like me to implement next.
 
