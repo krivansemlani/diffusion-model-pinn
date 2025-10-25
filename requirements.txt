@@ -1,0 +1,9 @@
+torch
+numpy
+matplotlib
+scikit-learn
+pyDOE
+scipy
+
+# Optional (for Jupyter):
+jupyter
